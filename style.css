@@ -1,0 +1,47 @@
+/* selecionar todos os documentos */
+*{
+    /* altera o espaçamento interno de uma tag */
+    padding: 0;
+    /* altera o espaçamento externo de uma tag */
+    margin: 0;
+    /* altera a familia da fonte */
+    font-family: Arial, Helvetica, sans-serif;
+}
+header{
+    background-color: beige;
+    padding: 30px;
+}
+h1{
+    /* altera o tamanho da fonte */
+    font-size: 16px;
+
+    margin-top: 7px;
+}
+/* lista */
+ul{
+    /* retira os estilos da lista */
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+}
+/* links externos */
+li{
+    /* o padding altera o espaçamento inteiro da tag */
+    padding: 10px
+}
+a{
+    /* retirar o sublinhado do texto */
+    text-decoration: none;
+    /* altera a cor da fonte */
+    color: black;
+}
+/* área de navegação */
+#navegacao{
+    display: flex;
+        /* alinha o contéudo com o espaço igual */
+    justify-content: space-between;
+}
+li:hover{
+   background-color: aquamarine;
+   border-radius: 10px;
+}
